@@ -13,7 +13,7 @@ namespace CadastroCliente
             if (string.IsNullOrWhiteSpace(txtNome.Text))
             {
                 //Alerta para o usuário
-                MessageBox.Show("Ô SUA ANTA, PREENCHE ESSE CAMPO DE NOME, PÔ!", "ATENÇÃO", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("annyeong amggg bota o nome afs", "ATENÇÃO", MessageBoxButtons.OK, MessageBoxIcon.Warning);
 
                 //Limpar o campo
                 txtNome.Clear();
@@ -28,7 +28,7 @@ namespace CadastroCliente
             if (string.IsNullOrWhiteSpace(txtIdade.Text))
             {
                 //Alerta para o usuário
-                MessageBox.Show("Ô SUA ANTA, PREENCHE ESSE CAMPO DE IDADE, PÔ!", "ATENÇÃO", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("bota a idade vei mds!", "ATENÇÃO", MessageBoxButtons.OK, MessageBoxIcon.Warning);
 
                 //Limpar o campo
                 txtIdade.Clear();
@@ -45,8 +45,10 @@ namespace CadastroCliente
                 this.Hide();
 
                 //Instanciar e exibir a tela do menu para o usuário
-                frmMenu dashboard = new frmMenu();
+                frmMenu dashboard = new frmMenu(txtNome.Text);
                 dashboard.Show();
+
+
             }
             }
             
